@@ -1,10 +1,11 @@
 // ==UserScript==
 // @name         YouTube AI Thumbnail Stamp
-// @namespace    https://github.com/yt-ai-filter
+// @namespace    yt-ai-filter
 // @version      1.0.0
 // @description  Stamps a big red AI on YouTube list thumbnails when YouTube labels that video as made with AI.
 // @match        https://www.youtube.com/*
 // @match        https://youtube.com/*
+// @icon         https://www.youtube.com/favicon.ico
 // @exclude      https://www.youtube.com/embed/*
 // @noframes
 // @run-at       document-idle
@@ -16,6 +17,9 @@
 // @grant        GM_addStyle
 // @connect      www.youtube.com
 // @connect      youtube.com
+// @license      MIT
+// @downloadURL  https://raw.githubusercontent.com/shuriken48/yt-ai-filter/refs/heads/main/yt-ai-stamp.user.js
+// @updateURL    https://raw.githubusercontent.com/shuriken48/yt-ai-filter/refs/heads/main/yt-ai-stamp.user.js
 // ==/UserScript==
 
 /*
