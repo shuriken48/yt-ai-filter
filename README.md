@@ -16,7 +16,7 @@ Current script version: **1.0.0**. The `@version` header in `yt-ai-stamp.user.js
    Or create a new script, replace the editor contents with `yt-ai-stamp.user.js`, and save.
 3. Reload any open YouTube tab.
 
-The header namespace is `yt-ai-filter`. `@downloadURL` and `@updateURL` both point at that raw file on `main`. Violentmonkey offers an update only when `@version` in the file is higher than the installed copy. Until then, paste the new file over the installed script and save.
+The header namespace is `yt-ai-filter` and the author is `shuriken48`. `@downloadURL` and `@updateURL` both point at that raw file on `main`. Violentmonkey offers an update only when `@version` in the file is higher than the installed copy. Until then, paste the new file over the installed script and save.
 
 It matches `https://www.youtube.com/*` and `https://youtube.com/*`. Embeds (`/embed/`) are excluded, and `@noframes` keeps it out of frames. `m.youtube.com` and YouTube Music are not matched.
 

@@ -3,6 +3,7 @@
 // @namespace    yt-ai-filter
 // @version      1.0.0
 // @description  Stamps a big red AI on YouTube list thumbnails when YouTube labels that video as made with AI.
+// @author       shuriken48
 // @match        https://www.youtube.com/*
 // @match        https://youtube.com/*
 // @icon         https://www.youtube.com/favicon.ico
