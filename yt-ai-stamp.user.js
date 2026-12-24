@@ -19,6 +19,8 @@
 // @connect      www.youtube.com
 // @connect      youtube.com
 // @license      MIT
+// @supportURL  https://github.com/shuriken48/yt-ai-filter/issues
+// @homepageURL https://github.com/shuriken48/yt-ai-filter
 // @downloadURL  https://raw.githubusercontent.com/shuriken48/yt-ai-filter/refs/heads/main/yt-ai-stamp.user.js
 // @updateURL    https://raw.githubusercontent.com/shuriken48/yt-ai-filter/refs/heads/main/yt-ai-stamp.user.js
 // ==/UserScript==
