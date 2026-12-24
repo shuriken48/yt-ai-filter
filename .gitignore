@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+README.txt
+*.log
+*.swp
+*~
+.idea/
+.vscode/
+.grok/
