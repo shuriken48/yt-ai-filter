@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         YouTube AI Thumbnail Stamp
 // @namespace    yt-ai-filter
-// @version      1.0.2
+// @version      1.0.0
 // @description  Stamps a big red AI on YouTube list thumbnails when YouTube labels that video as made with AI.
 // @author       shuriken48
 // @match        https://www.youtube.com/*
